@@ -1,0 +1,40 @@
+{
+	"Name": "SoundPad Controller",
+	"Description": "Trigger SoundPad sounds from your Ulanzi D200",
+	"Category": "SoundPad",
+	"Actions": [
+		{ "Name": "Play Sound", "Tooltip": "Play a specific SoundPad sound" },
+		{ "Name": "Play Random", "Tooltip": "Play a random SoundPad sound" },
+		{ "Name": "Pause / Resume", "Tooltip": "Pause or resume the current sound" },
+		{ "Name": "Stop", "Tooltip": "Stop playback" },
+		{ "Name": "Next Sound", "Tooltip": "Play the next sound in the list" },
+		{ "Name": "Previous Sound", "Tooltip": "Play the previous sound in the list" }
+	],
+	"Localization": {
+		"Status": "Status",
+		"Refresh": "Refresh",
+		"Sound": "Sound",
+		"Sound list": "Sound list",
+		"Select a sound...": "Select a sound...",
+		"Sound number": "Sound number",
+		"Playback": "Playback",
+		"Audio output": "Audio output",
+		"SoundPad default": "SoundPad default",
+		"Speakers + microphone": "Speakers + microphone",
+		"Speakers only": "Speakers only",
+		"Microphone only": "Microphone only",
+		"On key press": "On key press",
+		"Always play": "Always play",
+		"Play / stop (toggle)": "Play / stop (toggle)",
+		"Test": "Test",
+		"This action needs no configuration.": "This action needs no configuration.",
+		"Connected": "Connected",
+		"SoundPad not running": "SoundPad not running",
+		"Sent!": "Sent!",
+		"Failed": "Failed",
+		"SoundPad is not running": "SoundPad is not running. Open SoundPad and try again.",
+		"Could not send command to SoundPad": "Could not send the command to SoundPad.",
+		"Lost connection to SoundPad": "Lost connection to SoundPad.",
+		"No sound configured for this key": "No sound configured for this key. Open the key settings and pick a sound."
+	}
+}

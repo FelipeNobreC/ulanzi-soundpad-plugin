@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover" />
+  <title>Play Sound</title>
+  <link rel="stylesheet" href="../../libs/css/udpi.css">
+  <style>
+    .udpi-item-label { width: 112px; }
+    .sp-status-dot {
+      display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+      background: #e74c3c; flex: none;
+    }
+    .sp-status-row { display: flex; align-items: center; gap: 8px; min-height: 26px; }
+    .sp-muted { opacity: .6; font-size: 11px; }
+    .sp-btn {
+      background: #3a3d44; color: #eee; border: 1px solid #55585f; border-radius: 4px;
+      padding: 4px 12px; cursor: pointer; font-size: 12px;
+    }
+    .sp-btn:hover { background: #4a4d55; }
+  </style>
+</head>
+
+<body>
+  <div class="udpi-wrapper hidden">
+    <form id="property-inspector">
+
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize>Status</div>
+        <div class="udpi-item-value sp-status-row">
+          <span id="sp-status-dot" class="sp-status-dot"></span>
+          <span id="sp-status-text"></span>
+          <span id="sp-version" class="sp-muted"></span>
+          <button type="button" id="sp-refresh" class="sp-btn" data-localize>Refresh</button>
+        </div>
+      </div>
+
+      <div class="udpi-heading" data-localize>Sound</div>
+
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize>Sound list</div>
+        <select class="udpi-item-value select" id="sp-sound-select">
+          <option value="" data-localize>Select a sound...</option>
+        </select>
+      </div>
+
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize>Sound number</div>
+        <input class="udpi-item-value" type="number" min="1" step="1" name="soundIndex"
+          placeholder="1, 2, 3..." required>
+      </div>
+
+      <div class="udpi-heading" data-localize>Playback</div>
+
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize>Audio output</div>
+        <select class="udpi-item-value select" name="audioOutput">
+          <option value="default" selected data-localize>SoundPad default</option>
+          <option value="both" data-localize>Speakers + microphone</option>
+          <option value="speakers" data-localize>Speakers only</option>
+          <option value="mic" data-localize>Microphone only</option>
+        </select>
+      </div>
+
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize>On key press</div>
+        <select class="udpi-item-value select" name="pressBehavior">
+          <option value="play" selected data-localize>Always play</option>
+          <option value="toggle" data-localize>Play / stop (toggle)</option>
+        </select>
+      </div>
+
+      <div class="udpi-item">
+        <div class="udpi-item-label"></div>
+        <div class="udpi-item-value">
+          <button type="button" id="sp-test" class="sp-btn" data-localize>Test</button>
+        </div>
+      </div>
+
+    </form>
+  </div>
+
+  <script src="../../libs/js/constants.js"></script>
+  <script src="../../libs/js/eventEmitter.js"></script>
+  <script src="../../libs/js/timers.js"></script>
+  <script src="../../libs/js/utils.js"></script>
+  <script src="../../libs/js/ulanziApi.js"></script>
+  <script src="../pi-common.js"></script>
+  <script src="./inspector.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+{
+	"Name": "SoundPad Controller",
+	"Description": "Dispare sons do SoundPad pela sua Ulanzi D200",
+	"Category": "SoundPad",
+	"Actions": [
+		{ "Name": "Tocar Som", "Tooltip": "Toca um som específico do SoundPad" },
+		{ "Name": "Som Aleatório", "Tooltip": "Toca um som aleatório do SoundPad" },
+		{ "Name": "Pausar / Retomar", "Tooltip": "Pausa ou retoma o som atual" },
+		{ "Name": "Parar", "Tooltip": "Para a reprodução" },
+		{ "Name": "Próximo Som", "Tooltip": "Toca o próximo som da lista" },
+		{ "Name": "Som Anterior", "Tooltip": "Toca o som anterior da lista" }
+	],
+	"Localization": {
+		"Status": "Status",
+		"Refresh": "Atualizar",
+		"Sound": "Som",
+		"Sound list": "Lista de sons",
+		"Select a sound...": "Selecione um som...",
+		"Sound number": "Número do som",
+		"Playback": "Reprodução",
+		"Audio output": "Saída de áudio",
+		"SoundPad default": "Padrão do SoundPad",
+		"Speakers + microphone": "Alto-falantes + microfone",
+		"Speakers only": "Somente alto-falantes",
+		"Microphone only": "Somente microfone",
+		"On key press": "Ao pressionar",
+		"Always play": "Sempre tocar",
+		"Play / stop (toggle)": "Tocar / parar (alternar)",
+		"Test": "Testar",
+		"This action needs no configuration.": "Esta ação não precisa de configuração.",
+		"Connected": "Conectado",
+		"SoundPad not running": "SoundPad fechado",
+		"Sent!": "Enviado!",
+		"Failed": "Falhou",
+		"SoundPad is not running": "O SoundPad não está aberto. Abra o SoundPad e tente novamente.",
+		"Could not send command to SoundPad": "Não foi possível enviar o comando ao SoundPad.",
+		"Lost connection to SoundPad": "Conexão com o SoundPad perdida.",
+		"No sound configured for this key": "Nenhum som configurado nesta tecla. Abra as configurações da tecla e escolha um som."
+	}
+}

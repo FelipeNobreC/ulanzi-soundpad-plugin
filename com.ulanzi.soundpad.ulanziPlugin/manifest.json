@@ -1,0 +1,98 @@
+{
+  "Version": "1.0.0",
+  "Author": "Felipe Nobre",
+  "Name": "SoundPad Controller",
+  "Description": "Trigger SoundPad sounds from your Ulanzi D200. Play, stop, pause, skip and randomize sounds with zero setup inside SoundPad.",
+  "Icon": "assets/icons/pluginIcon.png",
+  "Category": "SoundPad",
+  "CategoryIcon": "assets/icons/categoryIcon.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "PrivateAPI": true,
+  "SupportedInMultiActions": false,
+  "UUID": "com.ulanzi.ulanzistudio.soundpad",
+  "Actions": [
+    {
+      "Name": "Play Sound",
+      "Icon": "assets/icons/play.png",
+      "PropertyInspectorPath": "property-inspector/playSound/inspector.html",
+      "state": 0,
+      "States": [
+        { "Image": "assets/actions/play.png" },
+        { "Image": "assets/actions/disconnected.png" }
+      ],
+      "Tooltip": "Play a specific SoundPad sound",
+      "UUID": "com.ulanzi.ulanzistudio.soundpad.playSound",
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Play Random",
+      "Icon": "assets/icons/random.png",
+      "PropertyInspectorPath": "property-inspector/random/inspector.html",
+      "state": 0,
+      "States": [
+        { "Image": "assets/actions/random.png" },
+        { "Image": "assets/actions/disconnected.png" }
+      ],
+      "Tooltip": "Play a random SoundPad sound",
+      "UUID": "com.ulanzi.ulanzistudio.soundpad.randomSound",
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Pause / Resume",
+      "Icon": "assets/icons/pause.png",
+      "PropertyInspectorPath": "property-inspector/simple/inspector.html",
+      "state": 0,
+      "States": [
+        { "Image": "assets/actions/pause.png" },
+        { "Image": "assets/actions/disconnected.png" }
+      ],
+      "Tooltip": "Pause or resume the current sound",
+      "UUID": "com.ulanzi.ulanzistudio.soundpad.togglePause",
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Stop",
+      "Icon": "assets/icons/stop.png",
+      "PropertyInspectorPath": "property-inspector/simple/inspector.html",
+      "state": 0,
+      "States": [
+        { "Image": "assets/actions/stop.png" },
+        { "Image": "assets/actions/disconnected.png" }
+      ],
+      "Tooltip": "Stop playback",
+      "UUID": "com.ulanzi.ulanzistudio.soundpad.stopSound",
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Next Sound",
+      "Icon": "assets/icons/next.png",
+      "PropertyInspectorPath": "property-inspector/simple/inspector.html",
+      "state": 0,
+      "States": [
+        { "Image": "assets/actions/next.png" },
+        { "Image": "assets/actions/disconnected.png" }
+      ],
+      "Tooltip": "Play the next sound in the list",
+      "UUID": "com.ulanzi.ulanzistudio.soundpad.nextSound",
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Previous Sound",
+      "Icon": "assets/icons/prev.png",
+      "PropertyInspectorPath": "property-inspector/simple/inspector.html",
+      "state": 0,
+      "States": [
+        { "Image": "assets/actions/prev.png" },
+        { "Image": "assets/actions/disconnected.png" }
+      ],
+      "Tooltip": "Play the previous sound in the list",
+      "UUID": "com.ulanzi.ulanzistudio.soundpad.previousSound",
+      "SupportedInMultiActions": false
+    }
+  ],
+  "OS": [
+    { "Platform": "windows", "MinimumVersion": "10" }
+  ],
+  "Software": { "MinVersion": "2.1.4" }
+}

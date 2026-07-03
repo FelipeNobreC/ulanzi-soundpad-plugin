@@ -1,0 +1,17 @@
+# Gerado em tempo de execucao pelo plugin
+logs/
+*.log
+
+# Saida do build do instalador (Inno Setup)
+installer/output/
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ATENCAO: node_modules/ws e vendorado de proposito (o plugin roda sem npm install).
+# Nao adicionar node_modules/ aqui.
+
+# Log criado pelo host Ulanzi dentro da pasta do plugin
+KWDMLog/
