@@ -1,5 +1,7 @@
 # SoundPad Controller para Ulanzi D200
 
+[![Available on Ulanzi Community Store](https://raw.githubusercontent.com/narlei/ulanzicommunitystore/main/docs/badges/ulanzi-community-store.svg)](https://ulanzicommunitystore.narlei.com)
+
 > 🇬🇧 *Ulanzi Studio plugin that triggers [SoundPad](https://leppsoft.com/soundpad/) sounds from the physical keys of Ulanzi D200 / D200H / D200X stream controllers, using SoundPad's official named-pipe remote control API. Docs below are in Portuguese; the code and code comments are self-explanatory.*
 
 Plugin para o **Ulanzi Studio** (controladoras Ulanzi D200 / D200H / D200X) que dispara sons do **SoundPad** (versão Steam ou standalone) diretamente pelos botões físicos da controladora.

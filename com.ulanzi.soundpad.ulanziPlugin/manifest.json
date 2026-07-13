@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Author": "Felipe Nobre",
   "Name": "SoundPad Controller",
   "Description": "Trigger SoundPad sounds from your Ulanzi D200. Play, stop, pause, skip and randomize sounds with zero setup inside SoundPad.",
